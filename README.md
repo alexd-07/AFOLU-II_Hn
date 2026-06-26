@@ -1,9 +1,9 @@
 # AFOLU-II_Hn
 
-##Objetivo
+## Objetivo
 Mantener el código actualizado para el usuario principal.
 
-##Equipo
+## Equipo
 Marlon Alexander Díaz
 
 ## Estructura del repositorio
