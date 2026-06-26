@@ -7,9 +7,9 @@ Mantener el código actualizado para el usuario principal.
 Marlon Alexander Díaz
 
 ## Estructura del repositorio
-Documentos metodologicos
-Scripts
-Data
-outputs
-config
+### Documentos metodologicos
+### Scripts
+### Data
+### outputs
+### config
 Repositorio creado para AFOLU II
